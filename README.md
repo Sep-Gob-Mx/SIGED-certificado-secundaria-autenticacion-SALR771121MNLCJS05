@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-SALR771121MNLCJS05
+SALR771121MNLCJS05
